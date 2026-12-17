@@ -2,7 +2,7 @@
 
 Doutora em Ciência da Computação (UFG, 2022), com tese premiada como a melhor do PPGCC em 2023. Aplico aprendizado profundo a problemas reais em duas frentes: **bioacústica** (identificar abelhas polinizadoras pelo som) e **biometria** (reconhecimento facial com equidade demográfica). Base em teoria dos grafos e complexidade computacional.
 
-[Lattes](https://lattes.cnpq.br/3639678638834402) · [ORCID](https://orcid.org/0000-0003-2010-4088) · [Google Scholar](https://scholar.google.com/citations?user=2c6z45QAAAAJ) · [LinkedIn](https://www.linkedin.com/in/fernanda-neiva-mesquita-13133122b)
+[Lattes](https://lattes.cnpq.br/3639678638834402) · [ORCID](https://orcid.org/0000-0003-2010-4088) · [Google Scholar](https://scholar.google.com/citations?user=2c6z45QAAAAJ) · [LinkedIn](https://www.linkedin.com/in/fernanda-neiva-mesquita)
 
 ## Em destaque
 
